@@ -2,18 +2,23 @@
 
 <img src="assets/header.svg" width="100%" alt="Harsh07dev — software, AI systems, backend and cloud" />
 
-<p>
-  <a href="https://github.com/harsh07dev"><img src="https://img.shields.io/badge/GitHub-harsh07dev-0b1b2b?style=flat-square&logo=github&logoColor=67e8f9" /></a>
-  <a href="https://github.com/harsh07dev?tab=repositories"><img src="https://img.shields.io/badge/Explore-Repositories-0b1b2b?style=flat-square&logo=git&logoColor=67e8f9" /></a>
-</p>
+<a href="https://github.com/harsh07dev"><img src="https://img.shields.io/badge/GitHub-harsh07dev-0b1b2b?style=flat-square&logo=github&logoColor=67e8f9" /></a>
+<a href="https://github.com/harsh07dev?tab=repositories"><img src="https://img.shields.io/badge/Explore-Repositories-0b1b2b?style=flat-square&logo=git&logoColor=67e8f9" /></a>
+<img src="https://komarev.com/ghpvc/?username=harsh07dev&style=flat-square&color=0891b2&label=PROFILE+VIEWS" />
+
+<br/>
+
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2600&pause=850&color=67E8F9&center=true&vCenter=true&width=720&lines=Building+systems%2C+not+just+screens.;Exploring+AI%2FML+and+backend+engineering.;Learning+by+shipping%2C+breaking+and+improving.;Turning+curiosity+into+working+software." alt="Animated typing introduction" /></a>
 
 </div>
+
+---
 
 ## `$ whoami`
 
 <table>
 <tr>
-<td width="43%" valign="middle" align="center">
+<td width="36%" valign="middle" align="center">
 <img src="assets/ascii-portrait.svg" width="100%" alt="Cyan ASCII portrait of Harsh" />
 </td>
 <td valign="middle">
@@ -29,8 +34,6 @@ I build software, explore intelligent systems, and enjoy understanding how thing
 </td>
 </tr>
 </table>
-
----
 
 ## `$ ls ./selected-work`
 
@@ -71,7 +74,7 @@ Hackathon project exploring transaction-network analysis.
 
 Programming coursework and practical implementations.
 
-<sub>TypeScript · Programming</sub>
+<sub>Programming · Coursework</sub>
 
 </td>
 </tr>
@@ -81,36 +84,46 @@ Programming coursework and practical implementations.
 
 ---
 
-## `$ ./activity --visualize`
+## `$ ./activity --live`
 
 <div align="center">
 
-### Contribution landscape
+### Contribution activity
 
-<img src="profile-3d-contrib/profile-night-view.svg" width="100%" alt="3D GitHub contribution landscape" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=harsh07dev&bg_color=071521&color=c6d8e2&line=22d3ee&point=67e8f9&area=true&hide_border=true" width="100%" alt="Live GitHub contribution activity graph" />
 
 ### Contribution snake
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="output/github-contribution-grid-snake.svg" />
-  <img src="output/github-contribution-grid-snake.svg" width="100%" alt="Animated contribution snake" />
+  <img src="output/github-contribution-grid-snake.svg" width="100%" alt="Animated GitHub contribution snake" />
 </picture>
 
+### 3D contribution landscape
+
+<img src="profile-3d-contrib/profile-night-view.svg" width="100%" alt="3D GitHub contribution landscape" />
+
 </div>
 
 ---
 
-## `$ cat ./github-metrics`
+## `$ cat ./metrics`
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=harsh07dev&show_icons=true&hide_border=true&bg_color=071521&title_color=67e8f9&icon_color=22d3ee&text_color=c6d8e2" height="160" alt="GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=harsh07dev&layout=compact&hide_border=true&bg_color=071521&title_color=67e8f9&text_color=c6d8e2" height="160" alt="Most used languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=harsh07dev&show_icons=true&include_all_commits=true&hide_border=true&bg_color=071521&title_color=67e8f9&icon_color=22d3ee&text_color=c6d8e2" height="165" alt="GitHub statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=harsh07dev&layout=compact&hide_border=true&bg_color=071521&title_color=67e8f9&text_color=c6d8e2" height="165" alt="Most used languages" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=harsh07dev&hide_border=true&background=071521&ring=22d3ee&fire=67e8f9&currStreakLabel=67e8f9&sideLabels=c6d8e2&currStreakNum=c6d8e2&sideNums=c6d8e2&dates=7895a5" height="165" alt="GitHub contribution streak" />
 </div>
 
 ---
 
 <div align="center">
+
+<a href="https://github.com/harsh07dev?tab=repositories"> <img src="https://img.shields.io/badge/Explore-my%20work-0b1b2b?style=for-the-badge&logo=github&logoColor=67e8f9" /></a>
 
 <sub><code>harsh07dev@github:~$</code> Thanks for stopping by. Keep building.</sub>
 

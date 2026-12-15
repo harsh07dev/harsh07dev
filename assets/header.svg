@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-label="Harsh07dev developer profile header">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#06111d"/><stop offset="1" stop-color="#102b3d"/></linearGradient><linearGradient id="cyan"><stop stop-color="#67e8f9"/><stop offset="1" stop-color="#0891b2"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#164e63" opacity=".42"/></pattern></defs>
+<rect width="1200" height="250" rx="18" fill="url(#bg)"/><rect width="1200" height="250" rx="18" fill="url(#grid)"/>
+<path d="M0 206H1200" stroke="#155e75"/><text x="64" y="62" fill="#67e8f9" font-family="monospace" font-size="17" letter-spacing="4">DEVELOPER PROFILE // 001</text>
+<text x="60" y="137" fill="url(#cyan)" font-family="Arial,sans-serif" font-size="64" font-weight="800" letter-spacing="2">HARSH07DEV</text>
+<text x="65" y="177" fill="#c6d8e2" font-family="monospace" font-size="19" letter-spacing="3">AI / BACKEND / SYSTEMS / CLOUD</text>
+<text x="65" y="225" fill="#67e8f9" font-family="monospace" font-size="13">harsh07dev@github:~$ build --learn --repeat _</text></svg>

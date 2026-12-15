@@ -1,6 +1,9 @@
 name: Refresh profile visuals
 
 on:
+  push:
+    paths:
+      - ".github/workflows/refresh-profile.yml"
   schedule:
     - cron: "23 3 * * *"
   workflow_dispatch:
@@ -12,6 +15,9 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v5
+
       - name: Generate 3D contribution landscape
         uses: yoshi389111/github-profile-3d-contrib@latest
         env:
@@ -27,6 +33,11 @@ jobs:
             output/github-contribution-grid-snake-dark.svg?palette=github-dark
 
       - name: Commit generated images
-        uses: stefanzweifel/git-auto-commit-action@v5
-        with:
-          commit_message: "chore: refresh profile activity visuals"
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A profile-3d-contrib output
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: refresh profile activity visuals"
+            git push
+          fi

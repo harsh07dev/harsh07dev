@@ -98,21 +98,9 @@ Programming coursework and practical implementations.
 
 <sub>Real contribution data · Circuit animation · Ocean palette · Light and dark themes</sub>
 
-### Ripple mode
-
-<img src="https://raw.githubusercontent.com/harsh07dev/harsh07dev/output/contribution-ripple-dark.svg" width="100%" alt="Animated ripple contribution graph" />
-
-### Contribution snake
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/harsh07dev/harsh07dev/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/harsh07dev/harsh07dev/output/github-contribution-grid-snake.svg" />
-  <img src="https://raw.githubusercontent.com/harsh07dev/harsh07dev/output/github-contribution-grid-snake.svg" width="100%" alt="Animated GitHub contribution snake" />
-</picture>
-
 ### 3D contribution landscape
 
-<img src="profile-3d-contrib/profile-cyan-3d.svg" width="100%" alt="Animated cyan and deep-blue 3D GitHub contribution landscape" />
+<img src="https://raw.githubusercontent.com/harsh07dev/harsh07dev/output/profile-3d-contrib/profile-cyan-3d.svg" width="100%" alt="Animated cyan and deep-blue 3D GitHub contribution landscape" />
 
 </div>
 

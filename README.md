@@ -84,20 +84,30 @@ Programming coursework and practical implementations.
 
 ---
 
-## `$ ./activity --live`
+## Contribution activity
 
 <div align="center">
 
-### Contribution activity
+### Animated contribution system
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=harsh07dev&bg_color=071521&color=c6d8e2&line=22d3ee&point=67e8f9&area=true&hide_border=true" width="100%" alt="Live GitHub contribution activity graph" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/harsh07dev/harsh07dev/output/contribution-fx-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/harsh07dev/harsh07dev/output/contribution-fx.svg" />
+  <img src="https://raw.githubusercontent.com/harsh07dev/harsh07dev/output/contribution-fx-dark.svg" width="100%" alt="Animated cyan circuit-board contribution graph" />
+</picture>
+
+<sub>Real contribution data · Circuit animation · Ocean palette · Light and dark themes</sub>
+
+### Ripple mode
+
+<img src="https://raw.githubusercontent.com/harsh07dev/harsh07dev/output/contribution-ripple-dark.svg" width="100%" alt="Animated ripple contribution graph" />
 
 ### Contribution snake
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="output/github-contribution-grid-snake.svg" />
-  <img src="output/github-contribution-grid-snake.svg" width="100%" alt="Animated GitHub contribution snake" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/harsh07dev/harsh07dev/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/harsh07dev/harsh07dev/output/github-contribution-grid-snake.svg" />
+  <img src="https://raw.githubusercontent.com/harsh07dev/harsh07dev/output/github-contribution-grid-snake.svg" width="100%" alt="Animated GitHub contribution snake" />
 </picture>
 
 ### 3D contribution landscape

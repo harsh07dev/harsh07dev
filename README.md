@@ -112,7 +112,7 @@ Programming coursework and practical implementations.
 
 ### 3D contribution landscape
 
-<img src="profile-3d-contrib/profile-night-view.svg" width="100%" alt="3D GitHub contribution landscape" />
+<img src="profile-3d-contrib/profile-cyan-3d.svg" width="100%" alt="Animated cyan and deep-blue 3D GitHub contribution landscape" />
 
 </div>
 

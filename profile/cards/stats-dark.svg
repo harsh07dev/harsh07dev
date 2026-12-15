@@ -64,7 +64,7 @@
   
     <rect x="28" y="24" width="14" height="14" rx="3" fill="#E1141A"/>
     <text x="52" y="36" font-size="15" font-weight="700" class="text-secondary">GITHUB STATS</text>
-    <rect x="494" y="20" width="108" height="22" rx="6" fill="#24100F" stroke="#2E1A1C"/><text x="548" y="35" font-size="11" text-anchor="middle" class="text-secondary">Sample data</text>
+    
     
       <rect class="block-drop" x="64" y="240" width="64" height="14" rx="3" fill="#5A0D12" style="animation-delay:0.00s"/>
       <rect class="block-drop" x="64" y="222" width="64" height="14" rx="3" fill="#5A0D12" style="animation-delay:0.06s"/>
@@ -73,7 +73,7 @@
       <rect class="block-drop" x="64" y="168" width="64" height="14" rx="3" fill="#9A1218" style="animation-delay:0.24s"/>
       <rect class="block-drop" x="64" y="150" width="64" height="14" rx="3" fill="#E1141A" style="animation-delay:0.30s"/>
       <rect class="block-drop" x="64" y="132" width="64" height="14" rx="3" fill="#E1141A" style="animation-delay:0.36s"/>
-      <text class="sq-pop" x="96" y="122" font-size="16" font-weight="700" text-anchor="middle" fill="#FBF3EC" style="animation-delay:0.42s">184</text>
+      <text class="sq-pop" x="96" y="122" font-size="16" font-weight="700" text-anchor="middle" fill="#FBF3EC" style="animation-delay:0.42s">164</text>
       <text x="96" y="286" font-size="13" text-anchor="middle" class="text-secondary">Commits</text>
     
     
@@ -86,10 +86,8 @@
       <text x="204" y="286" font-size="13" text-anchor="middle" class="text-secondary">PRs</text>
     
     
-      <rect class="block-drop" x="280" y="240" width="64" height="14" rx="3" fill="#5A0D12" style="animation-delay:0.28s"/>
-      <rect class="block-drop" x="280" y="222" width="64" height="14" rx="3" fill="#5A0D12" style="animation-delay:0.34s"/>
-      <rect class="block-drop" x="280" y="204" width="64" height="14" rx="3" fill="#5A0D12" style="animation-delay:0.40s"/>
-      <text class="sq-pop" x="312" y="194" font-size="16" font-weight="700" text-anchor="middle" fill="#FBF3EC" style="animation-delay:0.46s">9</text>
+      <rect class="block-drop" x="280" y="240" width="64" height="14" rx="3" fill="#24100F" style="animation-delay:0.28s"/>
+      <text class="sq-pop" x="312" y="230" font-size="16" font-weight="700" text-anchor="middle" fill="#FBF3EC" style="animation-delay:0.34s">0</text>
       <text x="312" y="286" font-size="13" text-anchor="middle" class="text-secondary">Issues</text>
     
     

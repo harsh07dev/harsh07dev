@@ -1,0 +1,120 @@
+{
+  "username": "harsh07dev",
+  "headerName": "HARSH",
+  "role": "Full-stack & systems developer building real-time, AI, and verification tools",
+  "location": "India",
+  "avatar": "profile/avatar.jpeg",
+  "avatarCrop": { "left": 45, "top": 115, "width": 690, "height": 690 },
+  "about": [
+    {
+      "message": "feat: rebuilding my GitHub profile README from scratch",
+      "date": "2026-12-15",
+      "ref": "HEAD -> main"
+    },
+    {
+      "message": "build: shipping ChatDesk C++17 TCP multi-client chat server with SQLite & JSON protocol",
+      "date": "2026-12-10"
+    },
+    {
+      "message": "ship: MiniCert formal neural network verification via abstract interpretation & LP",
+      "date": "2026-11-27"
+    },
+    {
+      "message": "init: joined GitHub and started shipping full-stack, hackathon & systems projects",
+      "date": "2025-10-15"
+    }
+  ],
+  "stack": [
+    { "name": "Python", "icon": "python" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "C++17", "icon": "cplusplus" },
+    { "name": "Dart", "icon": "dart" },
+    { "name": "React", "icon": "react" },
+    { "name": "Vite", "icon": "vite" },
+    { "name": "FastAPI", "icon": "fastapi" },
+    { "name": "Flutter", "icon": "flutter" },
+    { "name": "Tailwind CSS", "icon": "tailwindcss" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "SQLite", "icon": "sqlite" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "CMake", "icon": "cmake" },
+    { "name": "HTML5", "icon": "html5" },
+    { "name": "CSS3", "icon": "css3" }
+  ],
+  "projects": [
+    {
+      "name": "ChatDesk",
+      "url": "https://github.com/harsh07dev/OOP-CP",
+      "description": "Cross-platform C++17 TCP multi-client chat server with ephemeral rooms, SQLite message history, and a structured JSON protocol.",
+      "language": "C++",
+      "tags": ["C++17", "TCP Sockets", "SQLite"]
+    },
+    {
+      "name": "MiniCert",
+      "url": "https://github.com/harsh07dev/MiniCert-Mathematical-NN-Verification-System",
+      "description": "Formal neural network verification and certified robustness analysis framework built with abstract interpretation and LP relaxations.",
+      "language": "Python",
+      "tags": ["Formal Verification", "Abstract Interpretation", "LP"]
+    },
+    {
+      "name": "PUNARNIRMAN",
+      "url": "https://github.com/harsh07dev/PUNARNIRMAN",
+      "description": "Digital twin, redevelopment, and economic modeling platform with a Python backend, TypeScript frontend, and Docker setup.",
+      "language": "Python",
+      "tags": ["Digital Twin", "TypeScript", "Docker"]
+    },
+    {
+      "name": "Smriti_SIH",
+      "url": "https://github.com/harsh07dev/Smriti_SIH",
+      "description": "AI-powered, offline-first cognitive care platform for elderly dementia and MCI care in rural healthcare networks.",
+      "language": "Dart",
+      "tags": ["Flutter", "FastAPI", "PostgreSQL"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Discord",
+      "handle": "_harsh_s__0177",
+      "url": "https://discord.com",
+      "icon": "discord"
+    },
+    {
+      "label": "GitHub",
+      "handle": "harsh07dev",
+      "url": "https://github.com/harsh07dev",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "harsh-shedge",
+      "url": "https://www.linkedin.com/in/harsh-shedge-668415385",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "handle": "harshshedge8@gmail.com",
+      "url": "mailto:harshshedge8@gmail.com",
+      "icon": "email"
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondaryText": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondaryText": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  },
+  "animation": {
+    "cycleSeconds": 12
+  }
+}

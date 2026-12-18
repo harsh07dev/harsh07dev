@@ -439,11 +439,12 @@
     <rect class="sq-pop" x="868" y="114" width="13" height="13" rx="2.5" fill="#9A0B10" style="animation-delay:0.88s"/>
     <rect class="sq-pop" x="868" y="130" width="13" height="13" rx="2.5" fill="#F1E2DD" style="animation-delay:0.88s"/>
     <rect class="sq-pop" x="868" y="146" width="13" height="13" rx="2.5" fill="#F1E2DD" style="animation-delay:0.88s"/>
+    <rect class="sq-pop" x="868" y="162" width="13" height="13" rx="2.5" fill="#F1E2DD" style="animation-delay:0.88s"/>
     
     <rect x="914" y="58" width="330" height="58" rx="9" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
     <text x="932" y="78" font-size="12" class="text-secondary">Total Contributions</text>
     <text x="1226" y="84" font-size="20" font-weight="700" text-anchor="end" fill="#9A0B10">194</text>
-    <text x="932" y="102" font-size="11" class="text-secondary">2025-12-14 -&gt; 2026-12-17</text>
+    <text x="932" y="102" font-size="11" class="text-secondary">2025-12-14 -&gt; 2026-12-18</text>
   
     
     <rect x="914" y="130" width="330" height="58" rx="9" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>

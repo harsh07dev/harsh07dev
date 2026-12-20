@@ -101,7 +101,7 @@
       <rect class="block-drop" x="496" y="240" width="64" height="14" rx="3" fill="#5A0D12" style="animation-delay:0.56s"/>
       <rect class="block-drop" x="496" y="222" width="64" height="14" rx="3" fill="#5A0D12" style="animation-delay:0.62s"/>
       <rect class="block-drop" x="496" y="204" width="64" height="14" rx="3" fill="#5A0D12" style="animation-delay:0.68s"/>
-      <text class="sq-pop" x="528" y="194" font-size="16" font-weight="700" text-anchor="middle" fill="#FBF3EC" style="animation-delay:0.74s">8</text>
+      <text class="sq-pop" x="528" y="194" font-size="16" font-weight="700" text-anchor="middle" fill="#FBF3EC" style="animation-delay:0.74s">9</text>
       <text x="528" y="286" font-size="13" text-anchor="middle" class="text-secondary">Repos</text>
     
   

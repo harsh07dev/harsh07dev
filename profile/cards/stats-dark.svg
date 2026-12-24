@@ -73,7 +73,7 @@
       <rect class="block-drop" x="64" y="168" width="64" height="14" rx="3" fill="#9A1218" style="animation-delay:0.24s"/>
       <rect class="block-drop" x="64" y="150" width="64" height="14" rx="3" fill="#E1141A" style="animation-delay:0.30s"/>
       <rect class="block-drop" x="64" y="132" width="64" height="14" rx="3" fill="#E1141A" style="animation-delay:0.36s"/>
-      <text class="sq-pop" x="96" y="122" font-size="16" font-weight="700" text-anchor="middle" fill="#FBF3EC" style="animation-delay:0.42s">164</text>
+      <text class="sq-pop" x="96" y="122" font-size="16" font-weight="700" text-anchor="middle" fill="#FBF3EC" style="animation-delay:0.42s">210</text>
       <text x="96" y="286" font-size="13" text-anchor="middle" class="text-secondary">Commits</text>
     
     
@@ -82,7 +82,7 @@
       <rect class="block-drop" x="172" y="204" width="64" height="14" rx="3" fill="#5A0D12" style="animation-delay:0.26s"/>
       <rect class="block-drop" x="172" y="186" width="64" height="14" rx="3" fill="#9A1218" style="animation-delay:0.32s"/>
       <rect class="block-drop" x="172" y="168" width="64" height="14" rx="3" fill="#9A1218" style="animation-delay:0.38s"/>
-      <text class="sq-pop" x="204" y="158" font-size="16" font-weight="700" text-anchor="middle" fill="#FBF3EC" style="animation-delay:0.44s">23</text>
+      <text class="sq-pop" x="204" y="158" font-size="16" font-weight="700" text-anchor="middle" fill="#FBF3EC" style="animation-delay:0.44s">24</text>
       <text x="204" y="286" font-size="13" text-anchor="middle" class="text-secondary">PRs</text>
     
     

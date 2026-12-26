@@ -73,7 +73,8 @@
       <rect class="block-drop" x="64" y="168" width="64" height="14" rx="3" fill="#F08A80" style="animation-delay:0.24s"/>
       <rect class="block-drop" x="64" y="150" width="64" height="14" rx="3" fill="#E1141A" style="animation-delay:0.30s"/>
       <rect class="block-drop" x="64" y="132" width="64" height="14" rx="3" fill="#E1141A" style="animation-delay:0.36s"/>
-      <text class="sq-pop" x="96" y="122" font-size="16" font-weight="700" text-anchor="middle" fill="#1E0B0C" style="animation-delay:0.42s">213</text>
+      <rect class="block-drop" x="64" y="114" width="64" height="14" rx="3" fill="#E1141A" style="animation-delay:0.42s"/>
+      <text class="sq-pop" x="96" y="104" font-size="16" font-weight="700" text-anchor="middle" fill="#1E0B0C" style="animation-delay:0.48s">216</text>
       <text x="96" y="286" font-size="13" text-anchor="middle" class="text-secondary">Commits</text>
     
     
